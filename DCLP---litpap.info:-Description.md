@@ -97,6 +97,26 @@ In papyri.info we have e.g.
       </profileDesc>
 ```
 
+in litpap.info we have e.g.
+ * https://github.com/DCLP/idp.data/blob/master/DCLP/129/128966.xml#L68-L81
+```
+      <profileDesc>
+         <textClass>
+            <keywords>
+               <term>poetry lyric</term>
+               <term type="culture">literature</term>
+               <term type="religion">classical</term>
+               <term type="overview">Pindarus; Olympian odes 010.1-11, 24-35</term>
+            </keywords>
+         </textClass>
+         <langUsage>
+            <language ident="en">English</language>
+            <language ident="grc">Greek</language>
+         </langUsage>
+      </profileDesc>
+```
+
+
 
 
 
