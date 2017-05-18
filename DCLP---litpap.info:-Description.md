@@ -8,11 +8,9 @@ DCLP files aggregate both metadata and text in the one file. The files are organ
   * https://github.com/DCLP/idp.data/blob/master/DCLP/129/128966.xml
 
 * Example of a papyri.info file (hardly necessary, but here all the same) 
-http://papyri.info/ddbdp/bgu;1;22
-
-aggregates
-
-https://github.com/papyri/idp.data/blob/master/DDB_EpiDoc_XML/bgu/bgu.1/bgu.1.2.xml
+  * http://papyri.info/ddbdp/bgu;1;22
+    *aggregates
+  * https://github.com/papyri/idp.data/blob/master/DDB_EpiDoc_XML/bgu/bgu.1/bgu.1.2.xml
 
 and
 
