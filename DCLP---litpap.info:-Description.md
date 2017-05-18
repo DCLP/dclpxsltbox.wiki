@@ -20,7 +20,18 @@ DCLP files aggregate both metadata and text in the one file. The files are organ
 basically works in the same way as the DDBDP section of papyri.info.
 There have no changes to Leiden+ / xSugar so far. Some tweaks in the planning and perhaps to be carried out in the next few weeks. Things like indenting texts. Addition of text critical mark up are planned. Further proliferation of g types has taken place. Many of these should be re-encoded once we have new Leiden+ for them.
 
+### metadata section
+Lots of changes to the XML here.
 
+Starting with where there have been no changes: 
+
+Date section e.g.
+ * https://github.com/DCLP/idp.data/blob/master/DCLP/129/128966.xml#L42-L43
+   * remains the same as in papyri.info. The Date section in the Editor has remained the same.
+
+Provenance section e.g. 
+ * https://github.com/DCLP/idp.data/blob/master/DCLP/129/128966.xml#L42-L43
+   * remains the same as in papyri.info. The Provenance section in the Editor has remained the same.
 
 
 
