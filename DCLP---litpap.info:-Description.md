@@ -69,6 +69,7 @@ in litpap.info we have e.g.
 ```
 
 The editor has been modified in order to be able to enter such information.
+layoutDesc added; some attributes used where there are not any in papyri.info e.g. @form on objectDesc
 
 Changes to profileDesc
 
@@ -116,6 +117,7 @@ in litpap.info we have e.g.
       </profileDesc>
 ```
 
+@types on terms are new
 
 
 
