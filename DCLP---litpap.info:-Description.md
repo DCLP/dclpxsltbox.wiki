@@ -33,6 +33,22 @@ Provenance section e.g.
  * https://github.com/DCLP/idp.data/blob/master/DCLP/129/128966.xml#L42-L43
    * remains the same as in papyri.info. The Provenance section in the Editor has remained the same.
 
+Changes to physDesc
+
+In papyri.info we have e.g.
+ * https://github.com/papyri/idp.data/blob/master/HGV_meta_EpiDoc/HGV9/8983.xml#L22-L30
+```
+               <physDesc>
+                  <objectDesc>
+                     <supportDesc>
+                        <support>
+                           <material>Papyrus</material>
+                        </support>
+                     </supportDesc>
+                  </objectDesc>
+               </physDesc>
+```
+
 
 
 
