@@ -49,6 +49,26 @@ In papyri.info we have e.g.
                </physDesc>
 ```
 
+in litpap.info we have e.g.
+ * https://github.com/DCLP/idp.data/blob/master/DCLP/129/128966.xml#L25-L38
+```
+               <physDesc>
+                  <objectDesc form="codex">
+                     <supportDesc>
+                        <support>
+                           <material>papyrus</material>
+                        </support>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout writtenLines="28">
+                           <p>papyrus codex (written lines: [28] ?, pagination: 0)</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+               </physDesc>
+```
+
+
 
 
 
