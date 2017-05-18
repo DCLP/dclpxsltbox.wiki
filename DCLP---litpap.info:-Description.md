@@ -68,6 +68,35 @@ in litpap.info we have e.g.
                </physDesc>
 ```
 
+The editor has been modified in order to be able to enter such information.
+
+Changes to profileDesc
+
+In papyri.info we have e.g.
+ * https://github.com/papyri/idp.data/blob/master/HGV_meta_EpiDoc/HGV9/8983.xml#L53-L72
+```
+      <profileDesc>
+         <langUsage>
+            <language ident="fr">Französisch</language>
+            <language ident="en">Englisch</language>
+            <language ident="de">Deutsch</language>
+            <language ident="it">Italienisch</language>
+            <language ident="es">Spanisch</language>
+            <language ident="la">Latein</language>
+            <language ident="el">Griechisch</language>
+         </langUsage>
+         <textClass>
+            <keywords scheme="hgv">
+               <term>Eingabe</term>
+               <term>Tarmuthis an den Strategen Apion</term>
+               <term>Überfall durch die Frau eines πρεσβύτερος und ihn selbst</term>
+               <term>Zerstörung von Kleidung</term>
+               <term>Raub ihrer Ware (Gemüse) und Armreifen (Silber) in Abwesenheit ihres Ehemannes</term>
+            </keywords>
+         </textClass>
+      </profileDesc>
+```
+
 
 
 
