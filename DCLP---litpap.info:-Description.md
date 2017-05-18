@@ -15,6 +15,11 @@ DCLP files aggregate both metadata and text in the one file. The files are organ
   * https://github.com/papyri/idp.data/blob/master/HGV_meta_EpiDoc/HGV9/8983.xml
     * as well of course as picking up APIS info where it is available
 
+## Content of the files
+### body/text section
+basically works in the same way as the DDBDP section of papyri.info.
+There have no changes to Leiden+ / xSugar so far. Some tweaks in the planning and perhaps to be carried out in the next few weeks. Things like indenting texts. Addition of text critical mark up are planned. Further proliferation of g types has taken place. Many of these should be re-encoded once we have new Leiden+ for them.
+
 
 
 
