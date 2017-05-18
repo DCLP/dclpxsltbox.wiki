@@ -1,5 +1,6 @@
-Differences and Similarities: DCLP (litpap.info) and HGV/DDB (papyri.info)
+# Differences and Similarities: DCLP (litpap.info) and HGV/DDB (papyri.info)
 
+## File organisation
 DCLP files aggregate both metadata and text in the one file. The files are organised according to the TM number.
 
 Example of a DCLP file:
